@@ -26,7 +26,6 @@ import com.example.foodapp.Activity.Users.payment.VNPayUtils
 import com.example.foodapp.Activity.Cart.CartScreen
 import com.example.foodapp.Activity.Favorite.FavoriteScreen
 import com.example.foodapp.Activity.Order.OrderScreen
-import com.example.foodapp.Activity.Users.Profile.OrderHistoryScreen
 import com.example.foodapp.Activity.Profile.ChangePasswordScreen
 import com.example.foodapp.Activity.Profile.EditProfileScreen
 import com.example.foodapp.Activity.Profile.ProfileScreen
@@ -241,7 +240,6 @@ fun AppNavigation(
             composable("edit_profile") {
                 EditProfileScreen(userId = currentUserId, onBack = { navController.popBackStack() })
             }
-            composable("order_history") { OrderHistoryScreen() }
             composable("change_password") {
                 ChangePasswordScreen(
                     userId = currentUserId,

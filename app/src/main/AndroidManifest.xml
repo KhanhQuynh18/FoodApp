@@ -27,9 +27,6 @@
             android:name=".Activity.BaseActivity"
             android:exported="false" />
         <activity
-            android:name=".Activity.Order.OrderActivity"
-            android:exported="false" />
-        <activity
             android:name=".Activity.Profile.ProfileActivity"
             android:exported="false" />
         <activity
